@@ -1,0 +1,34 @@
+---
+description: Visitor-facing copy sounds like Andy, not a generated brand page
+alwaysApply: true
+---
+
+# Plain voice
+
+Cards, decks, bios, holding pages, and blurbs are Andy talking. Say who uses it, what it does, and where it runs. One fact per sentence. Australian English.
+
+The music bio, Cinnamon, and the bass page already sound like a person. Do not sand them into professional copy.
+
+Genealogy essays keep their own rule in `thinkers-maps-bias.mdc`. There, "load-bearing" can mean a claim the argument rests on. Do not use that word in a blurb, a deck, or a slide.
+
+Overview slides state the claim in a plain sentence. Skip the correction hinge ("not X, but Y", "X, not Y") and skip em dashes. A real negation can stay when it is the claim itself ("Freud did not invent the unconscious"). Quotations stay as printed, including Beauvoir's "one is not born, but rather becomes, a woman."
+
+## Do not
+
+- Résumé verbs and nouns: enabling, ensuring, leveraging, stakeholders, outcomes, evidence-quality, high-ownership, in service of, spatial picture, through-line
+- Slogan flips: "not X — Y", "Principles, not platitudes", "honest, not performative", "breadth with depth where it counts"
+- Empty triads (Learn · Write · Inspire) and invented aphorisms
+- Naming the page's job ("this corner", "non-workshop voice", "proves initiative")
+
+## Good vs bad
+
+```text
+❌ BAD: Delivered a working prototype on a shoestring: scrappy, high-ownership engineering in service of genuine community safety outcomes.
+✅ GOOD: Prototype and hosting were up in a few weeks, on almost no money.
+
+❌ BAD: Connect with me professionally and see my background, current role, and project experience.
+✅ GOOD: Work history and the Tree of Life role. Same person as the rest of this page.
+
+❌ BAD: The through-line is clear systems, honest delivery, and work you can hand to the next engineer.
+✅ GOOD: Say what the system does, ship it, and leave it so someone else can run it.
+```

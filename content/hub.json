@@ -38,10 +38,10 @@
     "url": "https://report.safermurrayroad.com",
     "stack": "React · Node.js · Docker · DigitalOcean",
     "bullets": [
-      "Designed and delivered a mobile-friendly public road safety incident reporting application — built with React, Node.js, and Docker on Digital Ocean — enabling community members to log and visualise dangerous incidents on a shared street",
-      "Integrated interactive maps to geolocate and display reported incidents, giving residents and Council a clear spatial picture of road safety patterns across the community",
-      "Built moderation workflows, statistical visualisation, and email alerting to ensure data integrity and present evidence-quality reporting to local government stakeholders",
-      "Delivered working prototype and hosting within weeks on a shoestring budget — a practical example of scrappy, high-ownership engineering in service of genuine community safety outcomes"
+      "Phone-friendly site where people on Murray Road log dangerous incidents. React, Node, Docker, DigitalOcean.",
+      "A map of those reports, so residents and Council can see where the problems are.",
+      "Moderation queue, basic stats, and email alerts, so the numbers hold up when they go to council.",
+      "Prototype and hosting were up in a few weeks, on almost no money."
     ]
   },
   "gallery_tagline": "Melbourne · stage · studio - and the studio dog on QA.",
@@ -169,7 +169,7 @@
     { "name": "Ron S Peno & The Superstitions", "dates": "" }
   ],
   "reading_list": {
-    "intro": "The photo is the real shelf at home — guitars and mic usually live a little further left. The list below mixes spines that are readable in that shot with a few desk and e-reader titles I still count as the same library. Status is honest, not performative: some spines are old friends, others are mid-flight.",
+    "intro": "The photo is the shelf at home. The guitars and the mic usually sit a bit further left. The list is spines I can read in that shot, plus a few desk and e-reader books from the same pile. Some are finished. Some I'm still in.",
     "categories": [
       {
         "label": "Home shelf — politics, media & dissent",
